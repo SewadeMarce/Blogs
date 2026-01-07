@@ -1,12 +1,17 @@
-import { Welcome } from "../welcome/welcome";
-
 export function meta() {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Accueil - Mon App" },
+    { name: "description", content: "Bienvenue sur mon application !" },
   ];
 }
 
+
 export default function Home() {
-  return <Welcome />;
+  return  (
+    <div>
+      <h1>Bienvenue sur mon app !</h1>
+      <p>Ceci est la page d'accueil.</p>
+    </div>
+  );
+  
 }
